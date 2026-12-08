@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/giphy.gif" width="500"/>
+  <img src="./assests/giphy.gif" width="500"/>
 </div>
 
 <h1 align="left">sahil kewat</h1>
@@ -97,7 +97,7 @@ things i reach for, no particular order (yes, all of them):
 
 <p align="left">
   <a href="https://github.com/Sahilkewat80085">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sahilkewat80085&theme=tokyo-night&hide_border=true" alt="activity graph" />
+    <img src="https://ghchart.rshah.org/7aa2f7/Sahilkewat80085" alt="Sahil's contribution graph" width="100%" />
   </a>
 </p>
 
